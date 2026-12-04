@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T11:57:36.340Z",
+  "updatedAt": "2026-12-04T10:30:42.230Z",
   "cards": [
     {
       "id": "mwyx2crbcqc2",
@@ -44878,6 +44878,396 @@
         "dees": {
           "box": 1,
           "due": "2026-11-27"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwpszq9",
+      "front": "suspenso",
+      "back": "Spannung; Suspense",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwpgtfz",
+      "front": "moverse",
+      "back": "sich bewegen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwprkxo",
+      "front": "el otro día",
+      "back": "neulich; letztens",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwps8br",
+      "front": "silencio",
+      "back": "Stille; Schweigen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwpd3pd",
+      "front": "misterio",
+      "back": "Geheimnis; Rätsel",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwplrqz",
+      "front": "oscuridad",
+      "back": "Dunkelheit",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqc0lm",
+      "front": "pesadilla",
+      "back": "Albtraum",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqahiv",
+      "front": "daba",
+      "back": "gab; gab gerade",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq0lty",
+      "front": "grito",
+      "back": "Schrei; Ruf",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq16du",
+      "front": "asesino",
+      "back": "Mörder",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqkq0o",
+      "front": "sombra",
+      "back": "Schatten",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqcr0l",
+      "front": "se come",
+      "back": "man isst; es wird gegessen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq2j73",
+      "front": "animado",
+      "back": "lebhaft; munter; fröhlich",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwql1z4",
+      "front": "se regalan",
+      "back": "man verschenkt; es werden verschenkt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwquqkh",
+      "front": "se regala",
+      "back": "man verschenkt; es wird verschenkt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqc9f3",
+      "front": "se baila",
+      "back": "man tanzt; es wird getanzt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqyyt4",
+      "front": "se celebran",
+      "back": "man feiert; es werden gefeiert",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq5mji",
+      "front": "se celebra",
+      "back": "man feiert; es wird gefeiert",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq53o7",
+      "front": "se usa",
+      "back": "man benutzt; es wird benutzt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqph0x",
+      "front": "carnaval",
+      "back": "Karneval",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqjzo0",
+      "front": "se trabaja",
+      "back": "man arbeitet; es wird gearbeitet",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqjauw",
+      "front": "se vive",
+      "back": "man lebt; es wird gelebt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqtkxm",
+      "front": "se puede ir",
+      "back": "man kann hingehen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqbp1z",
+      "front": "se almuerza",
+      "back": "man isst zu Mittag",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwqkmm1",
+      "front": "se desayuna",
+      "back": "man frühstückt",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mx8uexwq28b8",
+      "front": "se puede cenar",
+      "back": "man kann zu Abend essen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-04"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-04"
         }
       }
     }
