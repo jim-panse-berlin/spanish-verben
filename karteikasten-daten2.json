@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:30:42.230Z",
+  "updatedAt": "2026-12-07T13:03:04.413Z",
   "cards": [
     {
       "id": "mwyx2crbcqc2",
@@ -45268,6 +45268,201 @@
         "dees": {
           "box": 1,
           "due": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2auhpe",
+      "front": "venga",
+      "back": "kommen Sie; na los",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2bqjgx",
+      "front": "corte",
+      "back": "Schnitt; schneiden Sie",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2b7azj",
+      "front": "frente",
+      "back": "Stirn; Vorderseite; Front",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2brvrl",
+      "front": "profundo",
+      "back": "tief; tiefgründig",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2bynr0",
+      "front": "vaya",
+      "back": "gehen Sie; fahren Sie",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2bp16i",
+      "front": "atender",
+      "back": "bedienen; sich kümmern um",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2b6my9",
+      "front": "consultorio",
+      "back": "Praxis; Sprechzimmer",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2bx4fm",
+      "front": "operación",
+      "back": "Operation; Eingriff",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2b63h8",
+      "front": "operar",
+      "back": "operieren; bedienen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2b528l",
+      "front": "cirujano",
+      "back": "Chirurg",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2boyt7",
+      "front": "tome",
+      "back": "nehmen Sie",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2bcy56",
+      "front": "se preocupe",
+      "back": "sich Sorgen machen",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
+        }
+      }
+    },
+    {
+      "id": "mxda6g2b1v6b",
+      "front": "llame",
+      "back": "rufen Sie an; nennen Sie",
+      "dirs": {
+        "esde": {
+          "box": 1,
+          "due": "2026-12-07"
+        },
+        "dees": {
+          "box": 1,
+          "due": "2026-12-07"
         }
       }
     }
